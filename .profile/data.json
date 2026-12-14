@@ -1,0 +1,463 @@
+{
+ "key": "5af07a9a",
+ "stars": 29,
+ "contributions": 382,
+ "repos": 31,
+ "followers": 6,
+ "languages": [
+  [
+   "JavaScript",
+   3195786
+  ],
+  [
+   "TypeScript",
+   2618571
+  ],
+  [
+   "Rust",
+   267142
+  ],
+  [
+   "HTML",
+   226123
+  ],
+  [
+   "CSS",
+   189731
+  ],
+  [
+   "Kotlin",
+   127930
+  ],
+  [
+   "Jupyter Notebook",
+   105970
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 35
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "heibi",
+   "url": "https://github.com/karimm1620/heibi",
+   "text": "An offline-first Android habit tracker, savings tracker, and daily planner built with Expo, React Native, SQLite, and Material 3 Expressive.",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": [
+    "application",
+    "savings-tracker",
+    "habit-tracker",
+    "todos"
+   ]
+  },
+  {
+   "name": "AsrimCell-Store-V3",
+   "url": "https://github.com/karimm1620/AsrimCell-Store-V3",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": [
+    "store-platforms",
+    "web"
+   ]
+  },
+  {
+   "name": "Fizzi-Gutsy",
+   "url": "https://github.com/karimm1620/Fizzi-Gutsy",
+   "text": "Landing Page responsive",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": [
+    "dreidev",
+    "fizzi-prismic",
+    "gsap",
+    "nextjs",
+    "three-js",
+    "zustand-state-management"
+   ]
+  },
+  {
+   "name": "toolkitz",
+   "url": "https://github.com/karimm1620/toolkitz",
+   "text": "Local Document Tools, integrated with cli",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "docker",
+    "document-processing",
+    "local"
+   ]
+  },
+  {
+   "name": "polaid",
+   "url": "https://github.com/karimm1620/polaid",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "nodebase",
+   "url": "https://github.com/karimm1620/nodebase",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Sushii-Delivery",
+   "url": "https://github.com/karimm1620/Sushii-Delivery",
+   "text": "Sushi web",
+   "fork": false,
+   "stars": 2,
+   "language": "CSS",
+   "topics": [
+    "delivery-app",
+    "personal-project",
+    "web"
+   ]
+  },
+  {
+   "name": "karimm1620",
+   "url": "https://github.com/karimm1620/karimm1620",
+   "text": "my personal repository",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": [
+    "personal-blog"
+   ]
+  },
+  {
+   "name": "heishare",
+   "url": "https://github.com/karimm1620/heishare",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mimo",
+   "url": "https://github.com/karimm1620/mimo",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "outfit-matcher",
+   "url": "https://github.com/karimm1620/outfit-matcher",
+   "text": "A mobile application for managing a clothing collection and helping to choose outfits based on wardrobe contents, weather, and needs.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "apk",
+    "matcher",
+    "outfit"
+   ]
+  },
+  {
+   "name": "nebulaheart",
+   "url": "https://github.com/karimm1620/nebulaheart",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "productify",
+   "url": "https://github.com/karimm1620/productify",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "macbook-landing-page",
+   "url": "https://github.com/karimm1620/macbook-landing-page",
+   "text": "Mac-Book Landing page",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "landing-page"
+   ]
+  },
+  {
+   "name": "AsrimCells-Storee",
+   "url": "https://github.com/karimm1620/AsrimCells-Storee",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "My-Portfolio",
+   "url": "https://github.com/karimm1620/My-Portfolio",
+   "text": "Portfolio",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "portfolio",
+    "react",
+    "supabase",
+    "vite"
+   ]
+  },
+  {
+   "name": "Awwards-GSAP",
+   "url": "https://github.com/karimm1620/Awwards-GSAP",
+   "text": "First Time With GSAP",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "gsap"
+   ]
+  },
+  {
+   "name": "my-website",
+   "url": "https://github.com/karimm1620/my-website",
+   "text": "my first web",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "CodingCamp-19October26-abdulkarimsulaeman",
+   "url": "https://github.com/karimm1620/CodingCamp-19October26-abdulkarimsulaeman",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "modul-belajar-py",
+   "url": "https://github.com/karimm1620/modul-belajar-py",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "orbit",
+   "url": "https://github.com/karimm1620/orbit",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "blueprint",
+   "url": "https://github.com/karimm1620/blueprint",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "heibi-privacy-policy",
+   "url": "https://github.com/karimm1620/heibi-privacy-policy",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "todo-app",
+   "url": "https://github.com/karimm1620/todo-app",
+   "text": "first react native",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "let_down",
+   "url": "https://github.com/karimm1620/let_down",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "music-player",
+   "url": "https://github.com/karimm1620/music-player",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "cookie.co",
+   "url": "https://github.com/karimm1620/cookie.co",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Gemini-clone",
+   "url": "https://github.com/karimm1620/Gemini-clone",
+   "text": "Make a gemini ai clone with gemini API",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "ai",
+    "personal",
+    "website"
+   ]
+  },
+  {
+   "name": "Personal-Portofolio",
+   "url": "https://github.com/karimm1620/Personal-Portofolio",
+   "text": "My personal portfolio",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": [
+    "personal",
+    "portfolio",
+    "website",
+    "tailwind-css"
+   ]
+  },
+  {
+   "name": "Rymori.com",
+   "url": "https://github.com/karimm1620/Rymori.com",
+   "text": "this is my 3rd web guys, i make this web with bootsrap and flowbite.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "r.com-profile-website",
+   "url": "https://github.com/karimm1620/r.com-profile-website",
+   "text": "my 2nd website",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ]
+}

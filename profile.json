@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "login": "karimm1620",
+  "seed": "#F0CBA7",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "I build interfaces and small useful tools.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Earth"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer based in Indonesia"
+      },
+      {
+        "icon": "code",
+        "label": "Full-stack web, CLI tools & cross-platform apps"
+      },
+      {
+        "icon": "brand:linux",
+        "label": "Linux enthusiast"
+      },
+      {
+        "icon": "brand:googlecloud",
+        "label": "Cloud learner"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Web Dev",
+        "items": [
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next JS"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind CSS"
+          },
+          {
+            "icon": "brand:gsap",
+            "label": "GSAP"
+          },
+          {
+            "icon": "brand:threedotjs",
+            "label": "Three JS"
+          }
+        ]
+      },
+      {
+        "title": "Mobile Dev",
+        "items": [
+          {
+            "icon": "brand:createreactapp",
+            "label": "React Native"
+          },
+          {
+            "icon": "brand:expo",
+            "label": "Expo"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Nativewind"
+          },
+          {
+            "icon": "brand:sequelize",
+            "label": "Zustand"
+          },
+          {
+            "icon": "brand:sqlite",
+            "label": "SQLite"
+          },
+          {
+            "icon": "brand:jetpackcompose",
+            "label": "Jetpack Compose"
+          }
+        ]
+      },
+      {
+        "title": "Backend",
+        "items": [
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node JS"
+          },
+          {
+            "icon": "brand:go",
+            "label": "Golang"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Database & Auth",
+        "items": [
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
+          },
+          {
+            "icon": "brand:neon",
+            "label": "Neon"
+          },
+          {
+            "icon": "brand:convex",
+            "label": "Convex DB"
+          },
+          {
+            "icon": "brand:prisma",
+            "label": "Prisma"
+          },
+          {
+            "icon": "brand:drizzle",
+            "label": "Drizzle ORM"
+          },
+          {
+            "icon": "brand:clerk",
+            "label": "Clerk Auth"
+          }
+        ]
+      },
+      {
+        "title": "Networking",
+        "items": [
+          {
+            "icon": "brand:mikrotik",
+            "label": "Mikrotik"
+          },
+          {
+            "icon": "router",
+            "label": "Router & Access Point"
+          },
+          {
+            "icon": "brand:cisco",
+            "label": "Cisco"
+          },
+          {
+            "icon": "network_node",
+            "label": "LAN & Fiber Optic"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "heibi",
+      "polaid",
+      "Fizzi-Gutsy",
+      "nodebase",
+      "productify",
+      "toolkitz"
+    ],
+    "overrides": {
+      "polaid": {
+        "text": "A browser-based IDE inspired by modern coding environments, designed to provide a clean, interactive, and developer-frie",
+        "icon": "brand:devbox"
+      },
+      "Fizzi-Gutsy": {
+        "text": "A visually engaging frontend project focused on smooth motion, clean presentation, and an immersive user experience.",
+        "icon": "brand:cssdesignawards"
+      },
+      "nodebase": {
+        "icon": "automation",
+        "text": "A workflow automation platform inspired by n8n, built with modern web tools to explore visual logic, modular workflows, "
+      },
+      "productify": {
+        "icon": "shopping_cart",
+        "text": "A modular product platform split into frontend and backend services, built to explore full-stack architecture, product w"
+      },
+      "toolkitz": {
+        "text": "Local Document Tools, Integrated with CLI"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/rimmzz__/"
+      },
+      {
+        "icon": "brand:tiktok",
+        "url": "https://www.tiktok.com/@rimzzz___"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:abdulkarimsulaeman2@gmail.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Portfolio",
+        "url": "https://www.abdulkarims.my.id",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      },
+      {
+        "icon": "link",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/abdulkarimsulaeman",
+        "style": "tonal"
+      }
+    ]
+  }
+}

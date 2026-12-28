@@ -1,7 +1,7 @@
 {
- "key": "c5a60a6c",
+ "key": "cd5c246c",
  "stars": 29,
- "contributions": 381,
+ "contributions": 380,
  "repos": 31,
  "followers": 6,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
